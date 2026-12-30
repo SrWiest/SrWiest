@@ -1,4 +1,4 @@
-# SrWiest
+<p align="center"><img src="docs/banner.png" alt="SrWiest" width="100%"></p>
 
 Desenvolvo aplicativos e ferramentas para Android, desktop e servidores, com foco em câmeras, sincronização e automação.
 
@@ -14,4 +14,4 @@ Desenvolvo aplicativos e ferramentas para Android, desktop e servidores, com foc
 
 ## Tecnologias
 
-Kotlin · Rust · Python · Node.js · Linux
+![Kotlin](https://img.shields.io/badge/Kotlin-0f8a6a?style=flat-square) ![Android](https://img.shields.io/badge/Android-0f8a6a?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-0f8a6a?style=flat-square) ![Python](https://img.shields.io/badge/Python-0f8a6a?style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-0f8a6a?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-0f8a6a?style=flat-square)
