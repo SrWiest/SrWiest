@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/skald-banner.svg" alt="Perfil SrWiest" width="100%" />
+  <img src="docs/skald-topo.svg" alt="Perfil SrWiest" width="100%" />
 </p>
 
 <p align="center">
@@ -24,7 +24,7 @@
 
 <p align="center">
   <a href="https://github.com/SrWiest/skald-suite-cam">
-    <img src="docs/skald-destaque.svg" alt="skald-suite-cam" width="100%" />
+    <img src="docs/skald-cam.svg" alt="skald-suite-cam" width="100%" />
   </a>
 </p>
 
